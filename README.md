@@ -4,17 +4,19 @@ A curated list of frameworks that combine **Large Language Models (LLMs)** with 
 
 ---
 
+See the [contribution guide](contributing.md) for submission and validation steps.
+
 ## Contents
 
-- [🧠 Code & Algorithm Discovery](#-code--algorithm-discovery)
-- [🎮 Game Strategy & Planning](#-game-strategy--planning)
-- [🧠 Neural Architecture Search & AI Design](#-neural-architecture-search--ai-design)
-- [🧪 Molecule & Material Discovery](#-molecule--material-discovery)
-- [🧩 Prompt & Policy Optimization](#-prompt--policy-optimization)
+- [Code and Algorithm Discovery](#code-and-algorithm-discovery)
+- [Game Strategy and Planning](#game-strategy-and-planning)
+- [Neural Architecture Search and AI Design](#neural-architecture-search-and-ai-design)
+- [Molecule and Material Discovery](#molecule-and-material-discovery)
+- [Prompt and Policy Optimization](#prompt-and-policy-optimization)
 
 ---
 
-## 🧠 Code & Algorithm Discovery
+## Code and Algorithm Discovery
 
 - [AlphaEvolve (DeepMind, 2025)](https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms) - Gemini-based LLM agent that evolves entire programs, outperforming previous algorithm benchmarks, including a breakthrough in matrix multiplication.
 
@@ -34,13 +36,13 @@ A curated list of frameworks that combine **Large Language Models (LLMs)** with 
 
 - [SOAR](https://github.com/flowersteam/SOAR) - Self-improving LLM that fine-tunes itself from successful generations. Dominates ARC symbolic reasoning benchmark.
 
-### Additional Paper Roundups
+### Related Paper Collections
 
 - [LLM4EC](https://github.com/wuxingyu-ai/LLM4EC) - Community-sourced list of all papers at the intersection of LLMs and Evolutionary Computation.
 
 ---
 
-## 🎮 Game Strategy & Planning
+## Game Strategy and Planning
 
 - [LERO](https://arxiv.org/abs/2503.21807v1) - Evolves reward shaping functions and partial observation strategies in multi-agent RL with GPT assistance.
 
@@ -54,7 +56,7 @@ A curated list of frameworks that combine **Large Language Models (LLMs)** with 
 
 ---
 
-## 🧠 Neural Architecture Search & AI Design
+## Neural Architecture Search and AI Design
 
 - [ASI-Arch](https://arxiv.org/abs/2506.13131) - Gemini-based autonomous AI researcher that discovered 100+ transformer architectures outperforming human designs.
 
@@ -64,7 +66,7 @@ A curated list of frameworks that combine **Large Language Models (LLMs)** with 
 
 ---
 
-## 🧪 Molecule & Material Discovery
+## Molecule and Material Discovery
 
 - [ChemLatica](https://openreview.net/forum?id=jC9D4cKhfu) - Family of small chemistry LLMs trained on 100M property-labeled molecules. Combines with evolutionary prompts.
 
@@ -80,7 +82,7 @@ A curated list of frameworks that combine **Large Language Models (LLMs)** with 
 
 ---
 
-## 🧩 Prompt & Policy Optimization
+## Prompt and Policy Optimization
 
 - [Bayesian Prompt Optimization](https://arxiv.org/abs/2401.10778) - BO in prompt space, using embeddings + surrogate models for search.
 

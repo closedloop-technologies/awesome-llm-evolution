@@ -17,3 +17,5 @@ If you have Node.js available, also run:
 ```bash
 npx --yes awesome-lint
 ```
+
+Follow [the curation guide](AGENTS.md) and run `npx markdown-link-check README.md` to check the links.
